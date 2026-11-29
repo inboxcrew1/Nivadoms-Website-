@@ -245,9 +245,9 @@ export const Footer: React.FC = () => {
                     <MapPin size={13} />
                   </div>
                   <div>
-                    <span className="text-[10px] uppercase tracking-wider text-champagne-light/90 font-medium block">Manufacturing Entity</span>
-                    <span className="text-ivory font-normal text-xs block drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]">MAA BRIJESHWARI ENGINEERING</span>
-                    <span className="text-stone-light/90 font-normal text-[11px] block">Bulandshahar, UP • ISO 9001:2015</span>
+                    <span className="text-[10px] uppercase tracking-wider text-champagne-light/90 font-medium block">Production &amp; Engineering</span>
+                    <span className="text-ivory font-normal text-xs block drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]">NIVA Architectural Fabrication</span>
+                    <span className="text-stone-light/90 font-normal text-[11px] block">Bulandshahar, UP, India • ISO 9001:2015</span>
                   </div>
                 </div>
               </div>

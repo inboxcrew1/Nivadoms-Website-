@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
+import { getPrivateOwnershipRecord } from '@/lib/server/ownershipDb';
 
 interface ContactPayload {
   fullName?: string;
@@ -201,6 +202,7 @@ export async function GET(req: NextRequest) {
   }
 
   const inquiries = loadInquiries();
+  const ownershipRecord = getPrivateOwnershipRecord();
 
   if (format === 'json') {
     return NextResponse.json({ total: inquiries.length, inquiries });
@@ -366,6 +368,15 @@ export async function GET(req: NextRequest) {
       <div class="stat-card">
         <div class="stat-num">nivadoms@gmail.com</div>
         <div class="stat-label">Forwarding Destination</div>
+      </div>
+      <div class="stat-card" style="flex:1 1 380px;">
+        <div style="font-size:12px;font-weight:600;color:#D9A05B;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:6px;">Internal Ownership &amp; Production (Admin Only)</div>
+        <div style="font-size:11px;line-height:1.6;color:#D6C9BA;">
+          <div><strong style="color:#F7F3EB;">Brand Owner:</strong> ${ownershipRecord.ownership.brandOwner} (InboxCrew &amp; SIPVODA)</div>
+          <div><strong style="color:#F7F3EB;">Manufacturing Partner:</strong> ${ownershipRecord.manufacturing.partnerName} (${ownershipRecord.manufacturing.location.city}, ${ownershipRecord.manufacturing.location.state})</div>
+          <div><strong style="color:#F7F3EB;">Associated Person:</strong> ${ownershipRecord.manufacturing.associatedPerson}</div>
+          <div style="color:#EBBF7E;font-size:10px;margin-top:4px;">${ownershipRecord.manufacturing.ownershipClarification}</div>
+        </div>
       </div>
     </div>
 

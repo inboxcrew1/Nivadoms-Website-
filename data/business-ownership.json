@@ -1,0 +1,43 @@
+{
+  "brand": {
+    "name": "NIVA DOMS",
+    "fullName": "NIVA DOMS – NIVA Elevated Living",
+    "domain": "https://nivadoms.com",
+    "specialization": [
+      "Luxury geodesic dome structures",
+      "Prefabricated dome cabins",
+      "Modular resort accommodation",
+      "Premium hospitality structures",
+      "Custom dome architecture and fabrication solutions"
+    ]
+  },
+  "ownership": {
+    "brandOwner": "Sumit Singh Sahay",
+    "role": "Brand Owner & Founder",
+    "otherBusinessesOwned": [
+      "InboxCrew",
+      "SIPVODA"
+    ],
+    "confidentiality": "STRICT_INTERNAL_ONLY - Never expose on public website"
+  },
+  "manufacturing": {
+    "partnerName": "Maa Brijeshwari Engineering",
+    "partnerRole": "Manufacturing & Fabrication Partner",
+    "ownershipClarification": "Maa Brijeshwari Engineering is responsible for manufacturing and fabrication of NIVA DOMS products. It does not own the NIVA DOMS brand.",
+    "location": {
+      "city": "Bulandshahr",
+      "state": "Uttar Pradesh",
+      "country": "India",
+      "address": "0 Khuria Road, Azad Public School Ke Pas, Durga Enclave, Bulandshahar, Uttar Pradesh 203001, India"
+    },
+    "associatedPerson": "Lovekush Sharma (L. Pachauri)",
+    "certifications": {
+      "gstin": "09FOVPP5846F1ZT",
+      "udyam": "UDYAM-UP-18-0013586",
+      "enterpriseType": "MICRO",
+      "qualityStandard": "ISO 9001:2015"
+    }
+  },
+  "lastUpdated": "2026-11-29T12:25:33+05:30",
+  "accessControl": "RESTRICTED_ADMIN_AND_AUTHORIZED_VERIFICATION_ONLY"
+}

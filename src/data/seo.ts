@@ -110,25 +110,10 @@ export function getOrganizationSchema() {
     "telephone": "+91 85340 40174",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "0 Khuria Road, Azad Public School Ke Pas, Durga Enclave",
       "addressLocality": "Bulandshahar",
       "addressRegion": "Uttar Pradesh",
       "postalCode": "203001",
       "addressCountry": "IN"
-    },
-    "parentOrganization": {
-      "@type": "Organization",
-      "name": "MAA BRIJESHWARI ENGINEERING",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "0 Khuria Road, Azad Public School Ke Pas, Durga Enclave",
-        "addressLocality": "Bulandshahar",
-        "addressRegion": "Uttar Pradesh",
-        "postalCode": "203001",
-        "addressCountry": "IN"
-      },
-      "identifier": "09FOVPP5846F1ZT",
-      "taxID": "09FOVPP5846F1ZT"
     },
     "hasMerchantReturnPolicy": {
       "@type": "MerchantReturnPolicy",
@@ -175,19 +160,12 @@ export function getProductSchema(productId: 'd1' | 'd2') {
       "category": "Prefabricated & Modular Buildings",
       "brand": {
         "@type": "Brand",
-        "name": "NIVA"
+        "name": "NIVA DOMS"
       },
       "manufacturer": {
         "@type": "Organization",
-        "name": "MAA BRIJESHWARI ENGINEERING",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "0 Khuria Road, Azad Public School Ke Pas, Durga Enclave",
-          "addressLocality": "Bulandshahar",
-          "addressRegion": "Uttar Pradesh",
-          "postalCode": "203001",
-          "addressCountry": "IN"
-        }
+        "name": "NIVA DOMS",
+        "url": "https://nivadoms.com"
       },
       "offers": {
         "@type": "Offer",
@@ -245,19 +223,12 @@ export function getProductSchema(productId: 'd1' | 'd2') {
     "category": "Prefabricated & Modular Buildings",
     "brand": {
       "@type": "Brand",
-      "name": "NIVA"
+      "name": "NIVA DOMS"
     },
     "manufacturer": {
       "@type": "Organization",
-      "name": "MAA BRIJESHWARI ENGINEERING",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "0 Khuria Road, Azad Public School Ke Pas, Durga Enclave",
-        "addressLocality": "Bulandshahar",
-        "addressRegion": "Uttar Pradesh",
-        "postalCode": "203001",
-        "addressCountry": "IN"
-      }
+      "name": "NIVA DOMS",
+      "url": "https://nivadoms.com"
     },
     "offers": {
       "@type": "Offer",

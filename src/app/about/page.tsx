@@ -98,7 +98,7 @@ export default function AboutPage() {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-8 sm:mb-10">
             <span className="text-[10px] sm:text-[11px] font-sans uppercase tracking-[0.3em] text-champagne block mb-2 font-medium">
-              MANUFACTURING & ENGINEERING CREDENTIALS
+              MANUFACTURING &amp; ENGINEERING CREDENTIALS
             </span>
             <h3 className="font-serif text-2xl sm:text-3xl text-ivory font-normal">
               ENGINEERED IN INDIA TO RIGOROUS STANDARDS
@@ -109,14 +109,14 @@ export default function AboutPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
               <div>
                 <span className="text-[10px] font-sans uppercase tracking-[0.25em] text-champagne block mb-1">
-                  REGISTERED MANUFACTURING ENTITY
+                  ARCHITECTURAL FABRICATION
                 </span>
                 <h4 className="font-serif text-lg sm:text-xl text-ivory font-normal mb-3">
-                  MAA BRIJESHWARI ENGINEERING
+                  NIVA DOMS PRODUCTION FACILITY
                 </h4>
                 <p className="text-stone-warm text-xs sm:text-sm font-light font-sans leading-relaxed mb-4">
-                  0 Khuria Road, Azad Public School Ke Pas, Durga Enclave,<br />
-                  Bulandshahar, Uttar Pradesh 203001, India
+                  Bulandshahar, Uttar Pradesh, India<br />
+                  Dedicated off-site prefabrication, precision geodesic engineering, and turnkey architectural assembly.
                 </p>
                 <div className="inline-flex items-center gap-2 px-3 py-1 bg-champagne/10 border border-champagne/30 text-[11px] text-champagne font-sans font-light">
                   <span>Quality Management: ISO 9001:2015</span>
@@ -129,16 +129,16 @@ export default function AboutPage() {
                   <span className="text-ivory font-medium">NIVA DOMS</span>
                 </div>
                 <div className="flex justify-between items-center text-xs font-sans pb-2 border-b border-white/5">
-                  <span className="text-stone-warm font-light">GSTIN</span>
-                  <span className="text-ivory font-mono text-[11px]">09FOVPP5846F1ZT</span>
+                  <span className="text-stone-warm font-light">Specialization</span>
+                  <span className="text-ivory font-medium">Luxury Geodesic Domes &amp; Cabins</span>
                 </div>
                 <div className="flex justify-between items-center text-xs font-sans pb-2 border-b border-white/5">
-                  <span className="text-stone-warm font-light">UDYAM Registration</span>
-                  <span className="text-ivory font-mono text-[11px]">UDYAM-UP-18-0013586</span>
+                  <span className="text-stone-warm font-light">Engineering Standard</span>
+                  <span className="text-ivory font-sans text-xs">ISO 9001:2015 Production</span>
                 </div>
                 <div className="flex justify-between items-center text-xs font-sans">
-                  <span className="text-stone-warm font-light">Enterprise Category</span>
-                  <span className="text-ivory">MICRO</span>
+                  <span className="text-stone-warm font-light">Origin</span>
+                  <span className="text-ivory">Engineered &amp; Fabricated in India</span>
                 </div>
               </div>
             </div>
