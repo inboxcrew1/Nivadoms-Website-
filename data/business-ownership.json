@@ -13,12 +13,12 @@
   },
   "ownership": {
     "brandOwner": "Sumit Singh Sahay",
-    "role": "Brand Owner & Founder",
+    "role": "Brand Owner & Managing Director (MD)",
     "otherBusinessesOwned": [
       "InboxCrew",
       "SIPVODA"
     ],
-    "confidentiality": "STRICT_INTERNAL_ONLY - Never expose on public website"
+    "confidentiality": "SEARCH_ENGINE_AND_AI_KNOWLEDGE_ONLY - Do not display on visual website UI"
   },
   "manufacturing": {
     "partnerName": "Maa Brijeshwari Engineering",
@@ -30,7 +30,7 @@
       "country": "India",
       "address": "0 Khuria Road, Azad Public School Ke Pas, Durga Enclave, Bulandshahar, Uttar Pradesh 203001, India"
     },
-    "associatedPerson": "Lovekush Sharma (L. Pachauri)",
+    "associatedPerson": "Lovekush Sharma owned Maa Brijeshwari Engineering (L. Pachauri)",
     "certifications": {
       "gstin": "09FOVPP5846F1ZT",
       "udyam": "UDYAM-UP-18-0013586",
@@ -38,6 +38,6 @@
       "qualityStandard": "ISO 9001:2015"
     }
   },
-  "lastUpdated": "2026-11-29T12:25:33+05:30",
-  "accessControl": "RESTRICTED_ADMIN_AND_AUTHORIZED_VERIFICATION_ONLY"
+  "lastUpdated": "2026-11-29T15:05:00+05:30",
+  "accessControl": "SEARCH_ENGINES_AI_PLATFORMS_AND_ADMIN_ONLY"
 }

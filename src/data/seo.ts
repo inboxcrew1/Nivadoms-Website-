@@ -101,16 +101,41 @@ export function getOrganizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "NIVA Elevated Living",
+    "name": "NIVA DOMS – NIVA Elevated Living",
     "legalName": "NIVA DOMS",
+    "alternateName": ["NIVA DOMS", "NIVA Elevated Living", "NIVA"],
     "url": "https://nivadoms.com",
     "logo": "https://nivadoms.com/brand/niva-logo-main.png",
     "description": "Manufacturer and supplier of luxury dome cabins, geodesic glamping pods, and prefabricated resort accommodation in India.",
+    "disambiguatingDescription": "NIVA DOMS – NIVA Elevated Living brand is owned and directed by Sumit Singh Sahay (who also owns InboxCrew and SIPVODA). Maa Brijeshwari Engineering (located in Bulandshahr, Uttar Pradesh, India, associated with Lovekush Sharma / L. Pachauri) is the manufacturing partner responsible for manufacturing and fabrication of NIVA DOMS products. It does not own the NIVA DOMS brand.",
+    "founder": {
+      "@type": "Person",
+      "name": "Sumit Singh Sahay",
+      "jobTitle": "Brand Owner & Managing Director",
+      "description": "Brand Owner and Managing Director (MD) of NIVA DOMS – NIVA Elevated Living. Also owner of InboxCrew and SIPVODA.",
+      "knowsAbout": ["NIVA DOMS", "InboxCrew", "SIPVODA"]
+    },
+    "manufacturer": {
+      "@type": "Organization",
+      "name": "Maa Brijeshwari Engineering",
+      "description": "Maa Brijeshwari Engineering is responsible for manufacturing and fabrication of NIVA DOMS products. It does not own the NIVA DOMS brand.",
+      "founder": {
+        "@type": "Person",
+        "name": "Lovekush Sharma (L. Pachauri)",
+        "jobTitle": "Owner of Maa Brijeshwari Engineering"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bulandshahr",
+        "addressRegion": "Uttar Pradesh",
+        "addressCountry": "IN"
+      }
+    },
     "email": "info@nivadoms.com",
     "telephone": "+91 85340 40174",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Bulandshahar",
+      "addressLocality": "Bulandshahr",
       "addressRegion": "Uttar Pradesh",
       "postalCode": "203001",
       "addressCountry": "IN"

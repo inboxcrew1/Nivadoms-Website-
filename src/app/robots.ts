@@ -5,16 +5,24 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: '*',
-        allow: '/',
-        disallow: ['/api/'],
+        allow: ['/', '/llms.txt', '/.well-known/llms.txt', '/api/google-verify', '/api/business-verification', '/api/ai-knowledge'],
+        disallow: ['/api/admin/'],
       },
       {
-        userAgent: 'Googlebot',
-        allow: '/',
-      },
-      {
-        userAgent: 'Googlebot-Image',
-        allow: '/',
+        userAgent: [
+          'Googlebot',
+          'Google-Extended',
+          'Googlebot-Image',
+          'GPTBot',
+          'OAI-SearchBot',
+          'ChatGPT-User',
+          'PerplexityBot',
+          'ClaudeBot',
+          'anthropic-ai',
+          'bingbot',
+        ],
+        allow: ['/', '/llms.txt', '/.well-known/llms.txt', '/api/google-verify', '/api/business-verification', '/api/ai-knowledge'],
+        disallow: ['/api/admin/'],
       },
     ],
     sitemap: 'https://nivadoms.com/sitemap.xml',
