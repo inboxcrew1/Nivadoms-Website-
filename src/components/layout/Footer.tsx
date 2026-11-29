@@ -346,7 +346,7 @@ export const Footer: React.FC = () => {
             </div>
             <div className="flex flex-wrap items-center justify-center lg:justify-end gap-5 text-xs">
               <div className="flex items-center gap-1.5">
-                <span className="font-normal text-stone-light drop-shadow-[0_1px_2px_rgba(0,0,0,0.85)]">Designed &amp; Developed by</span>
+                <span className="font-normal text-stone-light drop-shadow-[0_1px_2px_rgba(0,0,0,0.85)]">Developed &amp; Owned by</span>
                 <a href="https://www.inboxcrew.in" target="_blank" rel="noopener noreferrer" className="text-champagne-light hover:text-gold-warm font-semibold tracking-wider underline underline-offset-4 decoration-champagne/60 hover:decoration-champagne transition-colors drop-shadow-[0_1px_2px_rgba(0,0,0,0.85)]">inboxcrew</a>
               </div>
               <span className="text-white/30 hidden sm:inline">•</span>

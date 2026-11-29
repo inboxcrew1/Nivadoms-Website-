@@ -59,6 +59,6 @@ This application is ready for zero-configuration deployment on [Vercel](https://
 
 ## Credits
 
-Designed & Developed by [inboxcrew](https://www.inboxcrew.in).
+Developed & Owned by [inboxcrew](https://www.inboxcrew.in).
 © NIVA Castle Elevated Living. All Rights Reserved.
 
